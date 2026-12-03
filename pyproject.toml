@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyChainedProxy"
+version = "2.0.0"
+description = "A pure-Python 3 module for chaining HTTP, HTTPS, SOCKS4/4a, SOCKS5, Tor, and TLS proxies."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Aman Kumar", email = "akdapunk@gmail.com" },
+]
+keywords = ["proxy", "socks", "socks4", "socks5", "http-proxy", "proxy-chain", "tor", "tls"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: Proxy Servers",
+    "Topic :: System :: Networking",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+requests = ["requests>=2.28"]
+dev = ["pytest>=7.0", "build>=1.0"]
+
+[project.urls]
+Homepage = "https://github.com/nighthawkk/pyChainedProxy"
+Repository = "https://github.com/nighthawkk/pyChainedProxy"
+"Bug Tracker" = "https://github.com/nighthawkk/pyChainedProxy/issues"
+Changelog = "https://github.com/nighthawkk/pyChainedProxy/blob/master/CHANGELOG.md"
+
+[project.scripts]
+pyChainedProxy = "pyChainedProxy:Main"
+pychainedproxy = "pyChainedProxy:Main"
+
+[tool.setuptools]
+packages = ["pyChainedProxy"]
+
+[tool.setuptools.package-data]
+pyChainedProxy = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
